@@ -1,0 +1,17 @@
+{
+  "name": "first-project",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "parcel ./src/index.html"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "dat.gui": "^0.7.9",
+    "three": "^0.187.0"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  }
+}

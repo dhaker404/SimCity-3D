@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>simcity</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <div id="root-window">
+        <div id="render-target"></div>
+    </div>
+
+    <script type="module">
+        import { createScene } from './js/scene.js';
+
+        window.onload = () => {
+            window.scene = createScene();
+
+            document.addEventListener('mousedown', window.scene.onMouseDown, false);
+            document.addEventListener('mouseup', window.scene.onMouseUp, false);
+            document.addEventListener('mousemove', window.scene.onMouseMove, false);
+
+            window.scene.start();
+        };
+    </script>
+</body>
+</html>
